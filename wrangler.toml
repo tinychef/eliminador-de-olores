@@ -1,0 +1,5 @@
+name = "eliminador-de-olores"
+compatibility_date = "2025-01-01"
+account_id = "d43e2ca141f4ec0067cc36a12f72e962"
+
+assets = { directory = "./public" }
