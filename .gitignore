@@ -1,3 +1,6 @@
 node_modules
 .DS_Store
 *.log
+
+# Salida del diagnostico Meta (contiene datos de cuenta) - nunca commitear
+meta-audit-output/
